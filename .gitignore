@@ -1,0 +1,10 @@
+# Gizli şifre dosyası (ASLA GİTHUB'A GİTMEMELİ)
+.streamlit/secrets.toml
+
+# Gereksiz Python dosyaları
+__pycache__/
+*.pyc
+
+# Sanal ortam klasörü (Eğer varsa)
+.venv/
+venv/
